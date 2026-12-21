@@ -1,0 +1,8 @@
+- vusual studio code -
+(git 프로그램을 대신하여 작성)
+ =git Hub에 연동하여 작성가능
+ project 폴더 생성
+폴더열기
+소스코드 클릭
+신뢰
+초기화
